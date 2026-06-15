@@ -1,0 +1,8 @@
+langsmith
+litellm>=1.83.7
+mitreattack-python
+openai
+pandas
+python-dotenv
+setuptools
+streamlit
